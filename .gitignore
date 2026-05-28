@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.Python
+build/
+dist/
+
+# Virtual environment
+.venv/
+venv/
+env/
+.python-version.bak
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_meta
+.jupyter/
+
+# CatBoost training artifacts
+catboost_info/
+
+# Joblib temp folders
+joblib_memmapping_folder_*/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Claude Code
+.claude/
+
+# Notebook backups (auto-generated)
+notebook_backups_*/
+
+# Course reference materials (copyrighted — not for public redistribution)
+class_reference/
+
+# Local secrets / env
+.env
+.env.local
+*.key
+
+# Large output files
+*.log
+*.tmp

@@ -1,0 +1,23 @@
+[project]
+name = "iowa-recidivism-ml"
+version = "0.1.0"
+description = "Iowa Prison Recidivism Prediction — ML 期末專案"
+requires-python = ">=3.11"
+dependencies = [
+    "catboost>=1.2.10",
+    "category-encoders>=2.9.0",
+    "fairlearn>=0.13.0",
+    "imbalanced-learn>=0.14.1",
+    "ipykernel>=7.2.0",
+    "jupyter>=1.1.1",
+    "lightgbm>=4.6.0",
+    "matplotlib>=3.10.9",
+    "numpy>=2.4.6",
+    "optuna>=4.8.0",
+    "pandas>=3.0.3",
+    "scikit-learn>=1.8.0",
+    "scikit-survival>=0.27.0",
+    "seaborn>=0.13.2",
+    "shap>=0.51.0",
+    "xgboost>=3.2.0",
+]
